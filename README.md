@@ -52,7 +52,8 @@
 
 > **[증거 자료 1: BIO 서버 스레드 폭증]**
 >
-> ![BIO Result]()
+> <img width="683" height="167" alt="스크린샷 2026-01-21 163841" src="https://github.com/user-attachments/assets/871e185e-5b2e-4e17-9eb8-9ca1863a8ba4" />
+
 > *(위 스크린샷에서 접속자 수와 스레드 수가 동일하게 증가하는 것을 확인할 수 있음)*
 
 ### 4.2 NIO (Non-Blocking I/O) 테스트 결과
@@ -62,7 +63,8 @@
 
 > **[증거 자료 2: NIO 서버 스레드 안정화]**
 >
-> ![NIO Result]()
+> <img width="740" height="163" alt="스크린샷 2026-01-21 163508" src="https://github.com/user-attachments/assets/15edc418-97ae-48d0-9f07-16f8d986b34e" />
+
 > *(접속자는 1.5만 명이나, 스레드 개수는 12개로 고정되어 있음을 확인)*
 
 ### 4.3 한계점 분석
